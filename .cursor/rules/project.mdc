@@ -1,0 +1,12 @@
+---
+description: AI Engineering Twin project-wide rules
+alwaysApply: true
+---
+
+Follow the project instructions in /AGENTS.md.
+
+Maintain modular architecture, model neutrality,
+testability and human engineering agency.
+
+Do not introduce unnecessary abstractions,
+frameworks or autonomous agents.
