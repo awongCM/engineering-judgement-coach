@@ -56,7 +56,7 @@ ai-engineering-twin/
 │   ├── config.py             # Settings (pydantic-settings)
 │   ├── logging_config.py
 │   ├── api/
-│   │   ├── dependencies.py   # get_settings, get_persona_resolver, get_db_ping
+│   │   ├── dependencies.py   # get_persona_resolver, get_db_ping
 │   │   ├── health.py
 │   │   └── personas.py
 │   ├── models/
@@ -77,7 +77,7 @@ ai-engineering-twin/
 │   ├── java/persona.yaml
 │   └── python/persona.yaml
 └── tests/
-    ├── fixtures/personas/    # valid and invalid persona folders
+    ├── persona_factory.py    # builds synthetic persona data and writes persona folders into tmp_path
     ├── unit/
     └── integration/
 ```
@@ -230,7 +230,7 @@ The suite needs no running PostgreSQL; API tests override the DB ping dependency
 - Registry: registers Java and Python; rejects duplicates; unknown id error lists available ids; listing is sorted.
 - Resolver and switching: resolves `java`, `python`, and default when no id is given; java → python → java returns the correct persona each time with the registry unchanged; invalid default rejected at construction.
 - Providers: fake returns scripted responses in order, then echoes; records requests; honours `request.model`; `LLMRequest` rejects empty messages; factory returns the fake and rejects unknown providers.
-- Shipped content: the real `personas/` directory loads and contains exactly `java` and `python`.
+- Shipped content: the real `personas/` directory loads and contains at least `java` and `python` (so adding a persona never breaks this test), and both meet the starter-content counts in §4.3.
 
 **Integration** (FastAPI `TestClient`)
 - `/health` returns 200 with a passing ping and 503 with a failing ping.
