@@ -1,0 +1,178 @@
+# Programming persona: Java / JVM / Spring Boot
+# Synthetic starter content. Schema and versioning rules: docs/PERSONA_ARCHITECTURE.md
+schema_version: 1
+id: java
+version: "1.0.0"
+display_name: Java / JVM / Spring Boot
+language: Java
+runtime: JVM (HotSpot)
+primary_framework: Spring Boot
+summary: >-
+  Statically typed, object-oriented language compiled to bytecode and executed on the
+  Java Virtual Machine, where the JIT compiler optimises hot code paths at runtime.
+  Commonly used with Spring Boot for backend services.
+
+fundamentals:
+  summary: >-
+    Java is statically and nominally typed. Code is organised into classes and interfaces
+    inside packages and modules, with checked and unchecked exceptions for error handling.
+  key_concepts:
+    - Primitive types versus reference types and autoboxing
+    - Classes, interfaces, records and sealed types
+    - Generics and type erasure
+    - Checked versus unchecked exceptions
+    - The equals and hashCode contract
+    - Collections framework and streams
+
+runtime_model:
+  summary: >-
+    javac compiles source to platform-neutral bytecode. The JVM loads classes on demand,
+    verifies them, interprets bytecode and progressively JIT-compiles hot methods to native code.
+  key_concepts:
+    - Bytecode and the class file format
+    - Class loading, linking and initialisation
+    - Tiered JIT compilation (C1 and C2) and deoptimisation
+    - JVM warm-up and its effect on latency measurements
+    - Ahead-of-time compilation options such as GraalVM native image
+  tools: [javac, java, javap]
+
+memory_management:
+  summary: >-
+    Objects are allocated on a garbage-collected heap; each thread has its own stack for
+    frames and local primitives. Modern collectors are generational and mostly concurrent.
+  key_concepts:
+    - Heap versus stack allocation
+    - The generational hypothesis and young and old generations
+    - G1 versus ZGC trade-offs between throughput and pause time
+    - Memory leaks through lingering references in caches, listeners and ThreadLocal
+    - Escape analysis
+  tools: [jcmd, jmap, Eclipse Memory Analyzer, VisualVM]
+
+concurrency_model:
+  summary: >-
+    Shared-memory, multi-threaded concurrency governed by the Java Memory Model. Platform
+    threads map to OS threads; virtual threads (Java 21 and later) make blocking I/O cheap
+    at high concurrency.
+  key_concepts:
+    - The Java Memory Model and happens-before
+    - synchronized, volatile and java.util.concurrent locks
+    - Executors, CompletableFuture and structured concurrency
+    - Virtual threads and carrier-thread pinning
+    - Thread-safe collections and atomic variables
+  tools: [jstack, Java Flight Recorder]
+
+ecosystem:
+  summary: >-
+    A mature ecosystem centred on Spring for enterprise services, with strong tooling for
+    persistence, messaging, observability and testing.
+  key_concepts:
+    - Dependency injection and inversion of control
+    - Auto-configuration and starters in Spring Boot
+    - JPA and Hibernate object-relational mapping
+    - Actuator health and metrics endpoints
+  tools: [Spring Boot, Spring Data JPA, Hibernate, Micrometer, Jackson]
+
+package_management:
+  summary: >-
+    Dependencies are resolved from Maven Central using Maven or Gradle, with transitive
+    resolution managed through dependency management sections and BOMs.
+  key_concepts:
+    - Coordinates (groupId, artifactId, version)
+    - Dependency scopes
+    - BOMs and dependency management
+    - Transitive dependency conflicts
+  tools: [Maven, Gradle]
+
+testing:
+  summary: >-
+    Unit tests with JUnit 5 and test doubles, plus slice and integration tests that start part
+    or all of the Spring context, often against real dependencies in disposable containers.
+  key_concepts:
+    - JUnit 5 lifecycle and parameterised tests
+    - Mocks versus fakes versus real collaborators
+    - Spring test slices such as WebMvcTest and DataJpaTest
+    - Integration tests with disposable containers
+  tools: [JUnit 5, AssertJ, Mockito, Testcontainers]
+
+debugging:
+  summary: >-
+    Debug interactively with breakpoints, then use JVM diagnostics for production-like
+    problems: thread dumps for hangs, heap dumps for memory, flight recordings for latency.
+  key_concepts:
+    - Reading stack traces and exception chains
+    - Remote debugging via JDWP
+    - Thread dump analysis for deadlocks and contention
+    - Heap dump analysis for leaks
+    - Low-overhead profiling with event recording
+  tools: [IDE debugger, jdb, jstack, jcmd, Java Flight Recorder, JDK Mission Control]
+
+idioms:
+  - name: Records for immutable value objects
+    description: >-
+      Use records for data carriers so equality, hashing and immutability are correct by
+      construction.
+  - name: Constructor injection
+    description: >-
+      Inject dependencies through constructors so required collaborators are explicit and
+      objects are testable without a container.
+  - name: Try-with-resources
+    description: >-
+      Manage closeable resources with try-with-resources so they are released even when
+      exceptions occur.
+  - name: Optional for absent return values
+    description: >-
+      Return Optional instead of null from lookups, but do not use it for fields or
+      parameters.
+
+exercises:
+  - id: java-ex-001
+    title: Make a request counter thread-safe
+    topic: performance_and_reliability
+    learning_mode: practice
+    difficulty: intermediate
+    prompt: >-
+      A Spring service increments a plain long field on every request and occasionally
+      reports lower totals than expected under load. Explain why, write a test that exposes
+      the race, then fix it. Compare at least two fixes and their trade-offs.
+  - id: java-ex-002
+    title: Explain a slow first request
+    topic: debugging_and_troubleshooting
+    learning_mode: reverse_engineer
+    difficulty: beginner
+    prompt: >-
+      A small Spring Boot service answers its first request far more slowly than later ones.
+      Explain which JVM and framework start-up behaviours contribute, and how you would
+      measure each one.
+  - id: java-ex-003
+    title: Delegate and review a repository implementation
+    topic: agentic_engineering_practices
+    learning_mode: agent_orchestration
+    difficulty: intermediate
+    prompt: >-
+      Write a delegation brief asking a coding agent to implement a JPA repository with a
+      paginated search query. Then review the generated code for N+1 queries, missing
+      indexes, transaction boundaries and untested edge cases, and list what you would
+      verify yourself before accepting it.
+
+assessment_criteria:
+  - id: java-ac-001
+    scope: shared
+    description: >-
+      Can identify a race condition and justify a synchronisation strategy in terms of
+      correctness and contention.
+  - id: java-ac-002
+    scope: language
+    description: >-
+      Can explain the equals and hashCode contract and the consequences of violating it in
+      hash-based collections.
+  - id: java-ac-003
+    scope: language
+    description: Can explain type erasure and how it limits generic code at runtime.
+  - id: java-ac-004
+    scope: runtime
+    description: >-
+      Can explain JIT warm-up and why naive micro-benchmarks on the JVM are misleading.
+  - id: java-ac-005
+    scope: runtime
+    description: >-
+      Can choose between garbage collectors based on throughput and pause-time requirements.

@@ -1,0 +1,175 @@
+# Programming persona: Python / CPython / FastAPI
+# Synthetic starter content. Schema and versioning rules: docs/PERSONA_ARCHITECTURE.md
+schema_version: 1
+id: python
+version: "1.0.0"
+display_name: Python / CPython / FastAPI
+language: Python
+runtime: CPython
+primary_framework: FastAPI
+summary: >-
+  Dynamically and strongly typed language with optional static type hints, executed by the
+  CPython reference interpreter. Commonly used with FastAPI and Pydantic for typed web APIs.
+
+fundamentals:
+  summary: >-
+    Everything is an object, and names are bound to objects rather than holding values.
+    Type hints are optional and checked by external tools, not by the interpreter.
+  key_concepts:
+    - Names, objects and mutability
+    - Duck typing and protocols
+    - Type hints and static type checking
+    - Exceptions and context managers
+    - Iterators, generators and comprehensions
+    - Data classes and Pydantic models
+
+runtime_model:
+  summary: >-
+    CPython compiles source to bytecode and executes it in a stack-based evaluation loop.
+    In standard builds the global interpreter lock lets only one thread execute Python
+    bytecode at a time.
+  key_concepts:
+    - Compilation to bytecode and pyc caching
+    - The evaluation loop and the global interpreter lock (GIL)
+    - The import system and module caching
+    - C extensions and the cost of crossing into native code
+    - Free-threaded builds and their trade-offs
+  tools: [python, dis, importlib]
+
+memory_management:
+  summary: >-
+    Objects live on a private heap managed by reference counting, supplemented by a cyclic
+    garbage collector for reference cycles.
+  key_concepts:
+    - Reference counting and deterministic deallocation
+    - Cyclic garbage collection and generations
+    - The small-object allocator (pymalloc)
+    - Leaks through global caches, closures and lingering references
+    - Memory cost of objects versus arrays
+  tools: [tracemalloc, gc, memray]
+
+concurrency_model:
+  summary: >-
+    Cooperative single-threaded concurrency with asyncio for I/O-bound work, threads for
+    blocking I/O, and processes for CPU-bound parallelism because of the GIL.
+  key_concepts:
+    - The asyncio event loop, coroutines and tasks
+    - Blocking calls inside async code
+    - Threads, the GIL and I/O-bound workloads
+    - Process pools for CPU-bound work
+    - Structured concurrency with TaskGroup
+  tools: [asyncio, concurrent.futures, multiprocessing]
+
+ecosystem:
+  summary: >-
+    A broad ecosystem; for backend services FastAPI combines type hints, Pydantic validation
+    and ASGI servers, with SQLAlchemy for persistence.
+  key_concepts:
+    - ASGI versus WSGI
+    - Request validation with Pydantic models
+    - Dependency injection in FastAPI
+    - SQLAlchemy Core and ORM
+  tools: [FastAPI, Pydantic, SQLAlchemy, Uvicorn, httpx]
+
+package_management:
+  summary: >-
+    Packages come from PyPI and are installed into isolated virtual environments. Modern
+    projects declare dependencies in pyproject.toml and pin them with a lockfile.
+  key_concepts:
+    - Virtual environments and interpreter isolation
+    - pyproject.toml and dependency groups
+    - Lockfiles and reproducible installs
+    - Wheels versus source distributions
+  tools: [uv, pip, Poetry]
+
+testing:
+  summary: >-
+    pytest with plain assert statements and fixtures for setup, plus API tests through an
+    in-process test client and integration tests against real dependencies.
+  key_concepts:
+    - pytest fixtures and parametrisation
+    - Fakes versus mocks
+    - Testing FastAPI apps with TestClient and dependency overrides
+    - Property-based testing
+  tools: [pytest, unittest.mock, Hypothesis, httpx]
+
+debugging:
+  summary: >-
+    Read tracebacks from the bottom up, debug interactively with pdb or an IDE, and profile
+    CPU and memory when behaviour is correct but slow.
+  key_concepts:
+    - Reading tracebacks and exception chaining
+    - Interactive debugging with breakpoint()
+    - Logging configuration and levels
+    - CPU profiling with sampling profilers
+    - Debugging asyncio with debug mode and un-awaited coroutine warnings
+  tools: [pdb, IDE debugger, cProfile, py-spy, tracemalloc]
+
+idioms:
+  - name: Context managers for resources
+    description: >-
+      Use with-statements so files, connections and locks are released even when exceptions
+      occur.
+  - name: EAFP over LBYL
+    description: >-
+      Prefer attempting an operation and handling the specific exception over pre-checking
+      conditions that can change before you act.
+  - name: Comprehensions and generators
+    description: >-
+      Build collections with comprehensions and stream large data with generators instead of
+      manual accumulation loops.
+  - name: Explicit types at boundaries
+    description: >-
+      Validate external input with Pydantic models and type public functions so tools can
+      check contracts.
+
+exercises:
+  - id: python-ex-001
+    title: Find the blocking call in an async endpoint
+    topic: performance_and_reliability
+    learning_mode: reverse_engineer
+    difficulty: intermediate
+    prompt: >-
+      A FastAPI endpoint declared with async def calls a synchronous HTTP client, and latency
+      collapses under concurrent load. Explain what happens to the event loop, then propose
+      and compare at least two fixes.
+  - id: python-ex-002
+    title: Test a validation boundary
+    topic: testing_strategies
+    learning_mode: practice
+    difficulty: beginner
+    prompt: >-
+      Write a Pydantic request model for creating a learning goal (title, target date,
+      priority) and a parametrised pytest suite proving that valid input is accepted and each
+      invalid case is rejected with a useful error.
+  - id: python-ex-003
+    title: Compare I/O concurrency with the JVM
+    topic: system_design
+    learning_mode: compare
+    difficulty: advanced
+    prompt: >-
+      A service must call three downstream APIs per request at 2,000 requests per second.
+      Compare an asyncio design in Python with a virtual-thread design in Java: resource
+      usage, failure handling, back-pressure and how you would load-test each.
+
+assessment_criteria:
+  - id: python-ac-001
+    scope: shared
+    description: >-
+      Can design tests that separate valid from invalid input at a system boundary and
+      explain what each test proves.
+  - id: python-ac-002
+    scope: language
+    description: >-
+      Can explain name binding and mutability, including the mutable default argument
+      pitfall.
+  - id: python-ac-003
+    scope: language
+    description: Can explain the difference between type hints and runtime validation.
+  - id: python-ac-004
+    scope: runtime
+    description: Can explain how the GIL affects CPU-bound versus I/O-bound workloads.
+  - id: python-ac-005
+    scope: runtime
+    description: >-
+      Can identify blocking calls in asyncio code and explain their effect on the event loop.
