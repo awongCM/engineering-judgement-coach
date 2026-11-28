@@ -20,5 +20,10 @@ alongside coding agents.
 ## Non-changes
 
 - No skill behaviour rewrite beyond naming/identity strings.
-- No repository rename in this change.
 - Host adapters continue to invoke `/engineering-twin`.
+
+## Repository rename
+
+GitHub repository renamed to `awongCM/engineering-judgement-coach`
+(formerly `awongCM/ai-engineering-twin`). GitHub redirects the old URL.
+Local checkout folder names may still vary by machine.

@@ -45,7 +45,7 @@ Deliver a runnable FastAPI modular-monolith foundation that:
 ## 3. Repository layout (created in M1)
 
 ```
-ai-engineering-twin/
+engineering-judgement-coach/
 ├── pyproject.toml            # uv-managed, requires-python >=3.11
 ├── uv.lock
 ├── .env.example

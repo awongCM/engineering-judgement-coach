@@ -70,7 +70,7 @@
 
 ```toml
 [project]
-name = "ai-engineering-twin"
+name = "engineering-judgement-coach"
 version = "0.1.0"
 description = "Engineering Judgement Coach: model-neutral engineering learning and mentoring PoC"
 requires-python = ">=3.11"
@@ -1665,7 +1665,7 @@ class Settings(BaseSettings):
 
 import logging
 
-_HANDLER_NAME = "ai-engineering-twin"
+_HANDLER_NAME = "engineering-judgement-coach"
 _STANDARD_RECORD_ATTRS = frozenset(
     vars(logging.LogRecord("", 0, "", 0, "", None, None))
 ) | {"message", "asctime", "color_message"}
