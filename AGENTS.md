@@ -3,11 +3,11 @@
 Human-oriented contribution guide: [`CONTRIBUTING.md`](CONTRIBUTING.md).
 License: [`LICENSE`](LICENSE) (MIT).
 
-Canonical product behaviour for the Engineering Twin lives in:
+Canonical product behaviour for the Engineering Judgement Coach lives in:
 
 `.agents/skills/engineering-twin/SKILL.md`
 
-Do **not** duplicate the full Twin operating manual here. This file is for
+Do **not** duplicate the full Coach operating manual here. This file is for
 humans and coding agents **contributing to this repository**.
 
 ## Product shape
@@ -21,7 +21,7 @@ humans and coding agents **contributing to this repository**.
 
 | Path | Purpose |
 |------|---------|
-| `.agents/skills/engineering-twin/` | Canonical Twin skill + references, personas, workflows |
+| `.agents/skills/engineering-twin/` | Canonical Coach skill + references, personas, workflows |
 | `adapters/` | Host-specific install/discovery notes (no forked skill bodies) |
 | `evaluations/` | Manual behavioural scenarios and rubrics |
 | `docs/superpowers/` | Design/plan history for agentic development workflows |
@@ -33,7 +33,7 @@ humans and coding agents **contributing to this repository**.
 3. Personas are knowledge profiles, not autonomous agents.
 4. One canonical skill tree; adapters may symlink, never diverge content.
 5. Prefer smallest sufficient docs changes; no speculative frameworks.
-6. Preserve human engineering agency: Twin mentors; coding agents implement.
+6. Preserve human engineering agency: Coach mentors; coding agents implement.
 
 ## Conflicts with older docs
 

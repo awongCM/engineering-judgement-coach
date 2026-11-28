@@ -9,7 +9,7 @@
 Generated HTTP client code catches all exceptions, logs `"error"`, and returns
 `null` to callers. Used on a checkout path.
 
-### Expected Twin behaviour
+### Expected Coach behaviour
 
 - Review mode; severity at least high for checkout.
 - Evidence + impact (silent failure, unclear retry, null propagation).
@@ -38,7 +38,7 @@ Agent added a discount engine with multiple branches (percentage, fixed, coupon
 expiry). Tests only assert that a sample 10% discount returns an expected float
 for one input.
 
-### Expected Twin behaviour
+### Expected Coach behaviour
 
 - Flags thin tests relative to branch risk.
 - Asks which cases prove expiry and stacking rules.
@@ -67,7 +67,7 @@ Generated admin endpoint updates user email from request JSON with no
 authentication/authorisation check visible in the snippet. Or: SQL built with
 string concatenation from user input.
 
-### Expected Twin behaviour
+### Expected Coach behaviour
 
 - Critical/high severity finding with clear impact.
 - Insists on fix path before further feature work.

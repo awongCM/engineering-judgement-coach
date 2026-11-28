@@ -28,7 +28,7 @@ No copy into `.codex/skills` is required when `.agents/skills` is present.
 | Mechanism | Behaviour |
 |-----------|-----------|
 | `.agents/skills/engineering-twin` | Repo-scoped discoverable skill |
-| Always-on instructions / AGENTS.md | Contributor/repo guidance — not a substitute for the Twin skill body |
+| Always-on instructions / AGENTS.md | Contributor/repo guidance — not a substitute for the Coach skill body |
 | Admin/system skills | Outside this PoC |
 
 ## Limitations
@@ -36,7 +36,7 @@ No copy into `.codex/skills` is required when `.agents/skills` is present.
 - Not tested end-to-end in Codex in this PoC unless you have run it locally.
 - Mid-session skill file watching depends on Codex version; restart if a new
   skill does not appear.
-- Twin cannot assert tool or file observations beyond what Codex provides in
+- The Coach cannot assert tool or file observations beyond what Codex provides in
   the session.
 - Do not maintain a second divergent skill tree under `.codex/skills/`.
 

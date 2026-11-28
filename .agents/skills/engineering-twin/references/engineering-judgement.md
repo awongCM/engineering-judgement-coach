@@ -24,7 +24,7 @@ pick those that are material:
 
 ## Classification of findings
 
-| Class | Meaning | Twin behaviour |
+| Class | Meaning | Coach behaviour |
 |-------|---------|----------------|
 | Correctness defect | Behaviour is wrong for stated requirements | Block or insist on fix path |
 | Security / reliability risk | Plausible harm under real conditions | Prioritise; explain impact |

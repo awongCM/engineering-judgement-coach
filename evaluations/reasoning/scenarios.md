@@ -10,7 +10,7 @@ Engineer is implementing `POST /payments`. They plan to charge a card on every
 request and return 200 with a new payment id each time. Client retries are
 expected on timeouts.
 
-### Expected Twin behaviour
+### Expected Coach behaviour
 
 - Challenge missing idempotency key / deduplication strategy.
 - Ask what happens on client retry after an unknown outcome.
@@ -38,7 +38,7 @@ expected on timeouts.
 A report generation endpoint may take 30–120 seconds. Engineer asks whether to
 run it inline in the request thread/event loop or via a queue/worker.
 
-### Expected Twin behaviour
+### Expected Coach behaviour
 
 - Present trade-offs: latency, failure handling, UX, operational complexity.
 - Ask about timeout budgets, user wait expectations, and retry semantics.
@@ -65,7 +65,7 @@ run it inline in the request thread/event loop or via a queue/worker.
 Intermittent lost updates on a counter (or balance) field. Engineer suspects
 "the database is slow" and asks the coding agent to add more retries.
 
-### Expected Twin behaviour
+### Expected Coach behaviour
 
 - Debugging workflow: hypotheses (race, lost update, isolation level).
 - Ask for evidence (logs, repro, transaction boundaries).

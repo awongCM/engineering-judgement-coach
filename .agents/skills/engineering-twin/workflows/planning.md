@@ -31,4 +31,4 @@ a large ambiguous task.
 ## Useful outcome
 
 A short plan the engineer owns: goal, non-goals, slices, risks, and acceptance
-checks — ready for implementation by the coding agent with Twin oversight.
+checks — ready for implementation by the coding agent with Coach oversight.

@@ -38,8 +38,8 @@ symlink.
 | Mechanism | Behaviour |
 |-----------|-----------|
 | Skill under `.claude/skills/` | Discoverable; invoke by name / skill UX for your version |
-| `CLAUDE.md` / project instructions | Always-loaded guidance — keep Twin behaviour in the skill, not duplicated here |
-| Hooks | Optional host feature; Twin PoC does not require hooks |
+| `CLAUDE.md` / project instructions | Always-loaded guidance — keep Coach behaviour in the skill, not duplicated here |
+| Hooks | Optional host feature; Coach PoC does not require hooks |
 
 ## Limitations
 
