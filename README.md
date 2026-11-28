@@ -10,6 +10,7 @@ It is **not** a standalone chat application or backend.
 
 Its purpose is to help engineers preserve, strengthen and continuously develop their engineering judgement while working alongside AI coding agents.
 
+> **Repository:** [awongCM/engineering-judgement-coach](https://github.com/awongCM/engineering-judgement-coach)  
 > **Technical skill id:** `engineering-twin`  
 > **Skill path:** `.agents/skills/engineering-twin/`  
 > The product display name is Engineering Judgement Coach; the skill identifier is unchanged so host discovery and adapters stay stable.

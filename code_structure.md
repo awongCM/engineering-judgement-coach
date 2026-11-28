@@ -1,7 +1,7 @@
 # Repository structure
 
 ```text
-ai-engineering-twin/
+engineering-judgement-coach/
 ├── README.md
 ├── AGENTS.md
 ├── CLAUDE.md
