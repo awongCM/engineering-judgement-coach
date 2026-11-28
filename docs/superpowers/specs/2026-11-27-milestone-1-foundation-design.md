@@ -1,8 +1,13 @@
 # Milestone 1 — Foundation: Design Spec
 
-- **Status:** Approved (brainstorming session, 2026-11-27)
-- **Scope:** AGENTS.md §15 Milestone 1 / §16 First Implementation Task only
-- **Canonical requirements:** `AGENTS.md`. This spec records Milestone 1 design decisions; it does not restate product requirements.
+> **SUPERSEDED (2026-11-28):** The product direction on `feature/embedded-engineering-twin`
+> is an embedded Agent Skill, not a FastAPI application. See
+> `docs/superpowers/specs/2026-11-28-embedded-engineering-twin-design.md`.
+> This document is retained for history only.
+
+- **Status:** Superseded — was Approved (brainstorming session, 2026-11-27)
+- **Scope:** AGENTS.md §15 Milestone 1 / §16 First Implementation Task only (historical)
+- **Canonical requirements (historical):** previous `AGENTS.md` application brief.
 
 ## 1. Goal
 

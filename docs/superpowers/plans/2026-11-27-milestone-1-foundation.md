@@ -1,6 +1,11 @@
 # Milestone 1 — Foundation Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> **SUPERSEDED (2026-11-28):** Do not execute this plan. The active product slice is
+> the embedded Engineering Twin skill
+> (`.agents/skills/engineering-twin/`). See
+> `docs/superpowers/specs/2026-11-28-embedded-engineering-twin-design.md`.
+
+> **For agentic workers (historical):** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** A runnable FastAPI modular-monolith foundation that loads, validates, registers and resolves the Java and Python programming personas, exposes `/health` and `/personas` endpoints, and defines a provider-neutral LLM interface with a deterministic fake.
 

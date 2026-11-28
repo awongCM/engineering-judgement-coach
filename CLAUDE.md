@@ -1,8 +1,13 @@
 # Claude Code Instructions
 
-Read and follow @AGENTS.md.
+Read and follow `AGENTS.md` for repository contribution rules.
 
-AGENTS.md is the canonical source of truth
-for architecture, implementation and engineering standards.
+Twin runtime behaviour is defined only in:
 
-Do not contradict or duplicate its requirements.
+`.agents/skills/engineering-twin/SKILL.md`
+
+To expose the skill in Claude Code, follow `adapters/claude-code/README.md`
+(symlink into `.claude/skills/` — do not fork skill content).
+
+Do not contradict the skill-first architecture or reintroduce a standalone
+application scaffold without an explicit approved change.
