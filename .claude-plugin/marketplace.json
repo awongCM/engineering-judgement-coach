@@ -1,0 +1,15 @@
+{
+  "name": "engineering-judgement-coach-marketplace",
+  "description": "Engineering Judgement Coach — mentoring and governance for AI-assisted engineering work.",
+  "owner": {
+    "name": "awongCM",
+    "email": "awong.cm@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "engineering-judgement-coach",
+      "source": "./",
+      "description": "Mentor, challenge and verify AI-assisted work so engineers stay sharp."
+    }
+  ]
+}

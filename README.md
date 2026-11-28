@@ -117,12 +117,15 @@ Details: [`adapters/cursor/README.md`](adapters/cursor/README.md).
 
 ## Claude Code and Codex
 
-Adapter documentation explains how to expose the same canonical skill to other compatible coding-agent environments.
+Claude Code is packaged as a plugin (`.claude-plugin/plugin.json`) with a
+self-hosted marketplace catalog (`.claude-plugin/marketplace.json`). Test with
+`claude --plugin-dir .`, or install from the GitHub marketplace once pushed.
+Anthropic directory submit is documented in the adapter.
 
 - [`adapters/claude-code/README.md`](adapters/claude-code/README.md)
 - [`adapters/codex/README.md`](adapters/codex/README.md)
 
-These hosts are documented according to their supported skill conventions.
+Codex packaging is still adapter-documented only (no Agent Plugin ZIP yet).
 
 This PoC does not claim end-to-end testing in Claude Code or Codex unless those environments have been verified locally.
 

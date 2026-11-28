@@ -8,6 +8,9 @@ engineering-judgement-coach/
 ├── code_structure.md
 ├── .cursor-plugin/
 │   └── plugin.json          # Cursor Plugin marketplace manifest
+├── .claude-plugin/
+│   ├── plugin.json          # Claude Code plugin manifest
+│   └── marketplace.json     # Self-hosted Claude marketplace catalog
 ├── assets/
 │   └── logo.svg             # Marketplace logotype (1:1 plate)
 ├── skills/
@@ -47,6 +50,6 @@ engineering-judgement-coach/
 ```
 
 Canonical skill content lives only under `.agents/skills/`. The `skills/`
-symlink exists for Cursor Plugin discovery and Marketplace packaging.
+symlink exists for Cursor and Claude Code plugin discovery and packaging.
 
 No application runtime scaffold in this PoC.
