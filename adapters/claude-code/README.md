@@ -10,8 +10,9 @@ Claude **directory / marketplace** packaging lives in a clean plugin folder:
 
 That folder contains a **regular copy** of the skill (no symlinks). Anthropic’s
 directory validator rejects symbolic links and rejects many repo-root files
-(for example `.cursor/rules/*.mdc` and historical docs that mention env
-credentials). Submit **only** the plugin path, not the repository root.
+(Anthropic’s allowlist rejects `.mdc` and many script/binary types across the
+repo for non-verified publishers). Submit with **Plugin path**
+`plugins/engineering-judgement-coach`.
 
 Sync after editing the canonical skill:
 
