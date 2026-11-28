@@ -1,0 +1,21 @@
+{
+  "name": "engineering-judgement-coach",
+  "description": "Mentor, challenge and verify AI-assisted work so engineers stay sharp. Embedded Engineering Judgement Coach skill for planning, implementation, review and agentic verification inside Cursor.",
+  "version": "0.1.0",
+  "author": {
+    "name": "awongCM",
+    "email": "awong.cm@gmail.com"
+  },
+  "homepage": "https://github.com/awongCM/engineering-judgement-coach",
+  "repository": "https://github.com/awongCM/engineering-judgement-coach",
+  "license": "MIT",
+  "keywords": [
+    "mentoring",
+    "engineering-judgement",
+    "governance",
+    "skills",
+    "learning",
+    "code-review"
+  ],
+  "skills": "./skills"
+}
