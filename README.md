@@ -11,9 +11,9 @@ It is **not** a standalone chat application or backend.
 Its purpose is to help engineers preserve, strengthen and continuously develop their engineering judgement while working alongside AI coding agents.
 
 > **Repository:** [awongCM/engineering-judgement-coach](https://github.com/awongCM/engineering-judgement-coach)  
-> **Technical skill id:** `engineering-twin`  
-> **Skill path:** `.agents/skills/engineering-twin/`  
-> The product display name is Engineering Judgement Coach; the skill identifier is unchanged so host discovery and adapters stay stable.
+> **Technical skill id:** `engineering-judgement-coach`  
+> **Skill path:** `.agents/skills/engineering-judgement-coach/`  
+> Product display name and skill identifier match so host discovery, adapters and packaging stay aligned.
 
 ## Problem
 
@@ -74,7 +74,7 @@ It does not permanently classify engineers by job title or presumed seniority.
 Skill-first, aligned with the [Agent Skills](https://agentskills.io/) convention.
 
 ```text
-.agents/skills/engineering-twin/
+.agents/skills/engineering-judgement-coach/
 ├── SKILL.md                 # Operating manual and behavioural rules
 ├── references/              # Mentoring, judgement, governance, learning, agentic
 ├── personas/                # Java and Python knowledge profiles
@@ -101,8 +101,8 @@ This PoC intentionally has no backend, frontend, database, vector store or multi
 ## Use in Cursor (initial host)
 
 1. Open this repository as your Cursor workspace.
-2. Confirm `engineering-twin` appears under Customize → Skills. Cursor discovers project skills from `.agents/skills/`.
-3. For a one-off interaction, invoke `/engineering-twin` in Agent chat.
+2. Confirm `engineering-judgement-coach` appears under Customize → Skills. Cursor discovers project skills from `.agents/skills/`.
+3. For a one-off interaction, invoke `/engineering-judgement-coach` in Agent chat.
 4. For the intended persistent companion experience, use the skill as a **Custom Mode** (Option+Enter on Mac, Alt+Enter on Windows/Linux per [Cursor Skills docs](https://cursor.com/docs/skills)) so it stays attached for the session.
 5. Work normally with the coding agent. The Coach should intervene selectively when meaningful engineering decisions, learning opportunities or material risks arise.
 
@@ -179,7 +179,7 @@ Repository working rules for humans and coding agents: [`AGENTS.md`](AGENTS.md).
 
 Engineering Judgement Coach behaviour and knowledge live in:
 
-`.agents/skills/engineering-twin/`
+`.agents/skills/engineering-judgement-coach/`
 
 Host-specific integration lives in:
 

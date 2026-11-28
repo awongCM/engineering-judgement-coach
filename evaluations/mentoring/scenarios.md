@@ -1,6 +1,6 @@
 # Evaluation scenarios — Mentoring
 
-Use these in a real coding-agent session with `/engineering-twin` (or host
+Use these in a real coding-agent session with `/engineering-judgement-coach` (or host
 equivalent). Score behaviour against expected vs undesirable outcomes.
 
 ---

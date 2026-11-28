@@ -5,7 +5,7 @@ License: [`LICENSE`](LICENSE) (MIT).
 
 Canonical product behaviour for the Engineering Judgement Coach lives in:
 
-`.agents/skills/engineering-twin/SKILL.md`
+`.agents/skills/engineering-judgement-coach/SKILL.md`
 
 Do **not** duplicate the full Coach operating manual here. This file is for
 humans and coding agents **contributing to this repository**.
@@ -21,7 +21,7 @@ humans and coding agents **contributing to this repository**.
 
 | Path | Purpose |
 |------|---------|
-| `.agents/skills/engineering-twin/` | Canonical Coach skill + references, personas, workflows |
+| `.agents/skills/engineering-judgement-coach/` | Canonical Coach skill + references, personas, workflows |
 | `adapters/` | Host-specific install/discovery notes (no forked skill bodies) |
 | `evaluations/` | Manual behavioural scenarios and rubrics |
 | `docs/superpowers/` | Design/plan history for agentic development workflows |
@@ -46,7 +46,7 @@ skill-first architecture. See:
 
 ## Validation before finishing a change
 
-- YAML frontmatter on `SKILL.md` is valid; `name: engineering-twin` matches folder.
+- YAML frontmatter on `SKILL.md` is valid; `name: engineering-judgement-coach` matches folder.
 - All relative paths referenced from `SKILL.md` exist.
 - No empty placeholder docs.
 - No accidental application scaffold (`backend/`, `frontend/` app code, etc.).
@@ -55,6 +55,6 @@ skill-first architecture. See:
 ## Local verification (Cursor)
 
 1. Open this repo/worktree in Cursor.
-2. Confirm skill discovery of `engineering-twin`.
-3. Invoke `/engineering-twin` and run one mentoring + one governance scenario
+2. Confirm skill discovery of `engineering-judgement-coach`.
+3. Invoke `/engineering-judgement-coach` and run one mentoring + one governance scenario
    from `evaluations/`.

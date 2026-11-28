@@ -2,7 +2,7 @@
 
 - **Status:** Implemented as PoC on `feature/embedded-engineering-twin`
 - **Supersedes:** FastAPI Milestone 1 application foundation direction for this product slice
-- **Canonical behaviour:** `.agents/skills/engineering-twin/SKILL.md`
+- **Canonical behaviour:** `.agents/skills/engineering-judgement-coach/SKILL.md`
 
 ## Goal
 
@@ -17,7 +17,7 @@ coaches agentic engineering **inside** existing coding-agent sessions.
 
 ## Architecture
 
-- Single canonical skill under `.agents/skills/engineering-twin/`
+- Single canonical skill under `.agents/skills/engineering-judgement-coach/`
 - Progressive disclosure via `references/`, `personas/`, `workflows/`
 - Thin host adapters that document discovery/install without forking content
 - Manual evaluation scenarios for mentoring, reasoning, and governance

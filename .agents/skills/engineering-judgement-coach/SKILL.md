@@ -1,5 +1,5 @@
 ---
-name: engineering-twin
+name: engineering-judgement-coach
 description: >-
   Embedded Engineering Judgement Coach that accompanies engineers inside their
   existing coding-agent sessions. Provides engineering mentorship, challenges

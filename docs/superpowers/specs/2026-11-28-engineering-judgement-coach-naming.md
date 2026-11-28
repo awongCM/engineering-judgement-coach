@@ -2,13 +2,14 @@
 
 - **Status:** Implemented on `feature/engineering-judgement-coach-naming`
 - **Date:** 2026-11-28
+- **Updated:** 2026-11-28 — skill id aligned with product name
 
 ## Decision
 
 **Product display name:** Engineering Judgement Coach  
 **Tagline:** Mentor, challenge and verify AI-assisted work so engineers stay sharp.  
-**Technical skill id (unchanged):** `engineering-twin`  
-**Skill directory (unchanged):** `.agents/skills/engineering-twin/`
+**Technical skill id:** `engineering-judgement-coach`  
+**Skill directory:** `.agents/skills/engineering-judgement-coach/`
 
 ## Rationale
 
@@ -17,10 +18,15 @@ second autonomous agent. The new name leads with judgement and coaching; the
 tagline covers mentoring, verification of AI-assisted work, and staying sharp
 alongside coding agents.
 
+Aligning the skill id and directory with the product name keeps host discovery
+(`/engineering-judgement-coach`), adapters and marketplace packaging consistent.
+The previous technical id was `engineering-twin` under
+`.agents/skills/engineering-twin/`.
+
 ## Non-changes
 
 - No skill behaviour rewrite beyond naming/identity strings.
-- Host adapters continue to invoke `/engineering-twin`.
+- Host adapters invoke `/engineering-judgement-coach`.
 
 ## Repository rename
 

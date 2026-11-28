@@ -8,7 +8,7 @@ engineering-judgement-coach/
 ├── code_structure.md
 ├── .agents/
 │   └── skills/
-│       └── engineering-twin/
+│       └── engineering-judgement-coach/
 │           ├── SKILL.md
 │           ├── references/
 │           │   ├── mentoring-principles.md

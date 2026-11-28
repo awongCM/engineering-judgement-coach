@@ -2,7 +2,7 @@
 
 Canonical skill path (do not fork content here):
 
-`.agents/skills/engineering-twin/SKILL.md`
+`.agents/skills/engineering-judgement-coach/SKILL.md`
 
 ## Discovery
 
@@ -20,10 +20,10 @@ From the repository root, expose the canonical skill via symlink:
 
 ```bash
 mkdir -p .claude/skills
-ln -sfn ../../.agents/skills/engineering-twin .claude/skills/engineering-twin
+ln -sfn ../../.agents/skills/engineering-judgement-coach .claude/skills/engineering-judgement-coach
 ```
 
-Add `.claude/skills/engineering-twin` only as a symlink. Do not copy `SKILL.md`
+Add `.claude/skills/engineering-judgement-coach` only as a symlink. Do not copy `SKILL.md`
 or references into a second tree.
 
 If your Claude Code build supports importing or reading `.agents/skills`, prefer
@@ -53,6 +53,6 @@ symlink.
 ## Verification
 
 1. Symlink as above; open the repo in Claude Code.
-2. Confirm `engineering-twin` appears in skills.
+2. Confirm `engineering-judgement-coach` appears in skills.
 3. Invoke it during a coding task and ask for a governance review of a small diff.
 4. Confirm it challenges or teaches without seizing implementation by default.

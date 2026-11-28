@@ -6,8 +6,8 @@ is a portable, model-neutral **Agent Skill** that mentors inside existing
 coding-agent sessions. Contributions should make the skill easier to adopt,
 adapt and trust — not turn it into a standalone application.
 
-The technical skill id remains `engineering-twin` under
-`.agents/skills/engineering-twin/`.
+The technical skill id is `engineering-judgement-coach` under
+`.agents/skills/engineering-judgement-coach/`.
 
 By contributing, you agree that your contributions are licensed under the
 [MIT License](LICENSE).
@@ -17,7 +17,7 @@ By contributing, you agree that your contributions are licensed under the
 1. Read [`README.md`](README.md) for product intent and limitations.
 2. Read [`AGENTS.md`](AGENTS.md) for repository working rules (especially useful
    if an coding agent is helping you).
-3. Treat `.agents/skills/engineering-twin/SKILL.md` as the behavioural source of
+3. Treat `.agents/skills/engineering-judgement-coach/SKILL.md` as the behavioural source of
    truth. Supporting depth lives in `references/`, `personas/` and `workflows/`.
 
 ## What kinds of contributions help most
@@ -43,7 +43,7 @@ By contributing, you agree that your contributions are licensed under the
 
 | Path | Contribute here when… |
 |------|------------------------|
-| `.agents/skills/engineering-twin/` | Changing Coach behaviour or knowledge |
+| `.agents/skills/engineering-judgement-coach/` | Changing Coach behaviour or knowledge |
 | `adapters/` | Explaining how a host discovers/exposes the skill |
 | `evaluations/` | Adding or tightening behavioural scenarios |
 | `docs/superpowers/` | Design/plan history for substantial changes |
@@ -63,8 +63,8 @@ By contributing, you agree that your contributions are licensed under the
 
 ### Pull request checklist
 
-- [ ] Skill id remains `engineering-twin` and lives under
-      `.agents/skills/engineering-twin/`.
+- [ ] Skill id is `engineering-judgement-coach` and lives under
+      `.agents/skills/engineering-judgement-coach/`.
 - [ ] YAML frontmatter on `SKILL.md` is valid; `name` matches the directory.
 - [ ] All paths referenced from `SKILL.md` exist.
 - [ ] Adapters do not contain a divergent copy of the skill body.
@@ -75,7 +75,7 @@ By contributing, you agree that your contributions are licensed under the
 ## Local verification
 
 1. Open this repository in Cursor (or your target host).
-2. Confirm `engineering-twin` is discoverable.
+2. Confirm `engineering-judgement-coach` is discoverable.
 3. Invoke the skill and run at least one mentoring and one governance scenario
    from `evaluations/`.
 4. For Claude Code or Codex changes, follow the matching file under `adapters/`

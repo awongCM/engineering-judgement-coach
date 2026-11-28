@@ -6,7 +6,7 @@ alwaysApply: true
 Follow the contributor instructions in /AGENTS.md.
 
 This repository is an embedded skill-first Engineering Judgement Coach.
-Canonical behaviour lives in `.agents/skills/engineering-twin/SKILL.md`.
+Canonical behaviour lives in `.agents/skills/engineering-judgement-coach/SKILL.md`.
 
 Maintain model neutrality and human engineering agency.
 Do not introduce a standalone application scaffold, unnecessary

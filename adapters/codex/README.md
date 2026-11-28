@@ -2,7 +2,7 @@
 
 Canonical skill path (do not fork content here):
 
-`.agents/skills/engineering-twin/SKILL.md`
+`.agents/skills/engineering-judgement-coach/SKILL.md`
 
 ## Discovery
 
@@ -16,9 +16,9 @@ and the [Agent Skills](https://agentskills.io/) convention notes.
 
 ## Install / expose
 
-1. Use this repository (skill already at `.agents/skills/engineering-twin`).
+1. Use this repository (skill already at `.agents/skills/engineering-judgement-coach`).
 2. Launch Codex with CWD inside the repo (or a subdirectory).
-3. Select or mention the `engineering-twin` skill via Codex's skill picker /
+3. Select or mention the `engineering-judgement-coach` skill via Codex's skill picker /
    `$` mention UX for your installed version.
 
 No copy into `.codex/skills` is required when `.agents/skills` is present.
@@ -27,7 +27,7 @@ No copy into `.codex/skills` is required when `.agents/skills` is present.
 
 | Mechanism | Behaviour |
 |-----------|-----------|
-| `.agents/skills/engineering-twin` | Repo-scoped discoverable skill |
+| `.agents/skills/engineering-judgement-coach` | Repo-scoped discoverable skill |
 | Always-on instructions / AGENTS.md | Contributor/repo guidance — not a substitute for the Coach skill body |
 | Admin/system skills | Outside this PoC |
 
@@ -43,6 +43,6 @@ No copy into `.codex/skills` is required when `.agents/skills` is present.
 ## Verification
 
 1. From repo root, start Codex.
-2. Confirm `engineering-twin` is listed.
+2. Confirm `engineering-judgement-coach` is listed.
 3. Invoke it and ask for progressive hints on a small unfamiliar snippet.
 4. Confirm hints escalate rather than dumping the full answer immediately.
