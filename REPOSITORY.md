@@ -1,4 +1,7 @@
-# AGENTS.md — Contributor instructions
+# REPOSITORY.md — Contributor instructions
+
+> Formerly `AGENTS.md`. Renamed so this repository can pass Anthropic’s
+> plugin-directory allowlist (which reserves the filename `AGENTS.md`).
 
 Human-oriented contribution guide: [`CONTRIBUTING.md`](CONTRIBUTING.md).
 License: [`LICENSE`](LICENSE) (MIT).

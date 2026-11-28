@@ -33,5 +33,5 @@ Java/JVM/Spring Boot and Python/CPython/FastAPI as knowledge profiles only.
 
 ## Definition of done (PoC)
 
-Documented in the implementation brief and `AGENTS.md` validation checklist;
+Documented in the implementation brief and `REPOSITORY.md` validation checklist;
 Cursor discovery and explicit invocation are the primary host verification path.

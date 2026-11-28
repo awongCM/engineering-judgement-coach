@@ -119,7 +119,7 @@ Details: [`adapters/cursor/README.md`](adapters/cursor/README.md).
 
 Claude Code is packaged under `plugins/engineering-judgement-coach/` (regular
 files, no symlinks) with a repo marketplace catalog in
-`.claude-plugin/marketplace.json`. Sync with `./scripts/sync-claude-plugin.sh`,
+`.claude-plugin/marketplace.json`. Sync with `rsync -a --delete .agents/skills/engineering-judgement-coach/ plugins/engineering-judgement-coach/skills/engineering-judgement-coach/`,
 then test with `claude --plugin-dir ./plugins/engineering-judgement-coach`.
 For Anthropic’s directory, set **Plugin path** to
 `plugins/engineering-judgement-coach` — see the Claude adapter.
@@ -185,7 +185,7 @@ This project is licensed under the [MIT License](LICENSE).
 Community contributions are welcome. See [`CONTRIBUTING.md`](CONTRIBUTING.md)
 for how to propose changes, what to avoid, and how to verify behaviour locally.
 
-Repository working rules for humans and coding agents: [`AGENTS.md`](AGENTS.md).
+Repository working rules for humans and coding agents: [`REPOSITORY.md`](REPOSITORY.md).
 
 Engineering Judgement Coach behaviour and knowledge live in:
 
@@ -199,4 +199,4 @@ Evaluation scenarios live in:
 
 `evaluations/`
 
-Do not duplicate the complete Engineering Judgement Coach instructions in `AGENTS.md`.
+Do not duplicate the complete Engineering Judgement Coach instructions in `REPOSITORY.md`.

@@ -28,7 +28,7 @@ No copy into `.codex/skills` is required when `.agents/skills` is present.
 | Mechanism | Behaviour |
 |-----------|-----------|
 | `.agents/skills/engineering-judgement-coach` | Repo-scoped discoverable skill |
-| Always-on instructions / AGENTS.md | Contributor/repo guidance — not a substitute for the Coach skill body |
+| Always-on instructions / REPOSITORY.md | Contributor/repo guidance — not a substitute for the Coach skill body |
 | Admin/system skills | Outside this PoC |
 
 ## Limitations

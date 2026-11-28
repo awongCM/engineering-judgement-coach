@@ -3,8 +3,8 @@
 ```text
 engineering-judgement-coach/
 ├── README.md
-├── AGENTS.md
-├── CLAUDE.md
+├── REPOSITORY.md
+├── CLAUDE_CODE.md
 ├── code_structure.md
 ├── .cursor-plugin/
 │   └── plugin.json          # Cursor Plugin marketplace manifest
@@ -17,7 +17,7 @@ engineering-judgement-coach/
 │       ├── LICENSE
 │       └── skills/engineering-judgement-coach/   # synced copy of canonical skill
 ├── assets/
-│   └── logo.svg             # Cursor Marketplace logotype (1:1 plate)
+│   └── logo.png             # Cursor Marketplace logotype (1:1 plate)
 ├── skills/
 │   └── engineering-judgement-coach/   # symlink → ../.agents/skills/… (Cursor)
 ├── .agents/
@@ -31,8 +31,6 @@ engineering-judgement-coach/
 │   ├── cursor/README.md
 │   ├── claude-code/README.md
 │   └── codex/README.md
-├── scripts/
-│   └── sync-claude-plugin.sh
 ├── evaluations/
 │   ├── mentoring/scenarios.md
 │   ├── reasoning/scenarios.md

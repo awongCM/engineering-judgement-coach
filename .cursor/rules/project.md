@@ -3,7 +3,7 @@ description: Engineering Judgement Coach project-wide rules
 alwaysApply: true
 ---
 
-Follow the contributor instructions in /AGENTS.md.
+Follow the contributor instructions in /REPOSITORY.md.
 
 This repository is an embedded skill-first Engineering Judgement Coach.
 Canonical behaviour lives in `.agents/skills/engineering-judgement-coach/SKILL.md`.

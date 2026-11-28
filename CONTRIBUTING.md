@@ -15,7 +15,7 @@ By contributing, you agree that your contributions are licensed under the
 ## Before you start
 
 1. Read [`README.md`](README.md) for product intent and limitations.
-2. Read [`AGENTS.md`](AGENTS.md) for repository working rules (especially useful
+2. Read [`REPOSITORY.md`](REPOSITORY.md) for repository working rules (especially useful
    if an coding agent is helping you).
 3. Treat `.agents/skills/engineering-judgement-coach/SKILL.md` as the behavioural source of
    truth. Supporting depth lives in `references/`, `personas/` and `workflows/`.
@@ -29,7 +29,7 @@ By contributing, you agree that your contributions are licensed under the
 - Typos, link fixes and documentation that reduces adoption friction.
 - Plugin packaging notes that **reuse** the canonical skill without forking it.
   After editing `.agents/skills/engineering-judgement-coach/`, run
-  `./scripts/sync-claude-plugin.sh` so the Claude directory package stays current.
+  `rsync -a --delete .agents/skills/engineering-judgement-coach/ plugins/engineering-judgement-coach/skills/engineering-judgement-coach/` so the Claude directory package stays current.
 
 ## What to avoid
 
@@ -49,7 +49,7 @@ By contributing, you agree that your contributions are licensed under the
 | `adapters/` | Explaining how a host discovers/exposes the skill |
 | `evaluations/` | Adding or tightening behavioural scenarios |
 | `docs/superpowers/` | Design/plan history for substantial changes |
-| `README.md` / `AGENTS.md` | Adoption and contributor orientation |
+| `README.md` / `REPOSITORY.md` | Adoption and contributor orientation |
 
 ## How to propose a change
 

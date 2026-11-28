@@ -17,7 +17,7 @@ repo for non-verified publishers). Submit with **Plugin path**
 Sync after editing the canonical skill:
 
 ```bash
-./scripts/sync-claude-plugin.sh
+rsync -a --delete .agents/skills/engineering-judgement-coach/ plugins/engineering-judgement-coach/skills/engineering-judgement-coach/
 ```
 
 ## Discovery
@@ -48,7 +48,7 @@ Plugin skills use a prefix, e.g.
 ## Local test
 
 ```bash
-./scripts/sync-claude-plugin.sh
+rsync -a --delete .agents/skills/engineering-judgement-coach/ plugins/engineering-judgement-coach/skills/engineering-judgement-coach/
 claude plugin validate --strict ./plugins/engineering-judgement-coach
 claude --plugin-dir ./plugins/engineering-judgement-coach
 ```
@@ -64,7 +64,7 @@ claude plugin install engineering-judgement-coach@engineering-judgement-coach-ma
 
 1. Sync and push:
    ```bash
-   ./scripts/sync-claude-plugin.sh
+   rsync -a --delete .agents/skills/engineering-judgement-coach/ plugins/engineering-judgement-coach/skills/engineering-judgement-coach/
    git add plugins/engineering-judgement-coach
    # commit + push
    ```
@@ -82,7 +82,10 @@ Docs: [Pre-submission checklist](https://claude.com/docs/plugins/pre-submission-
 ## Limitations
 
 - The Claude package under `plugins/` is a distribution copy; edit the canonical
-  skill under `.agents/skills/` and re-run the sync script before release.
+  skill under `.agents/skills/` and re-run the `rsync` sync before release.
+- Project notes for Claude Code live in `CLAUDE_CODE.md` (not `CLAUDE.md`, which
+  Anthropic’s directory allowlist reserves). For local auto-load:
+  `ln -sf CLAUDE_CODE.md CLAUDE.md` (gitignored).
 - Directory listing depends on Anthropic review.
 - No continuous session observation beyond Claude Code’s own tooling.
 
