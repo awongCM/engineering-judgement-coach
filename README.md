@@ -1,8 +1,8 @@
-# HHB AI Engineering Twin
+# AI Engineering Twin
 
 Portable, model-neutral **embedded engineering mentoring skill** for AI coding agents.
 
-The HHB AI Engineering Twin lives inside the engineer's existing Cursor, Claude Code, Codex or compatible coding-agent conversation.
+The AI Engineering Twin lives inside the engineer's existing Cursor, Claude Code, Codex or compatible coding-agent conversation.
 
 It is **not** a standalone chat application or backend.
 
