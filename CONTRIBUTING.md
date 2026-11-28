@@ -28,6 +28,8 @@ By contributing, you agree that your contributions are licensed under the
 - Accurate host adapter docs under `adapters/` (discovery, install, limitations).
 - Typos, link fixes and documentation that reduces adoption friction.
 - Plugin packaging notes that **reuse** the canonical skill without forking it.
+  After editing `.agents/skills/engineering-judgement-coach/`, run
+  `./scripts/sync-claude-plugin.sh` so the Claude directory package stays current.
 
 ## What to avoid
 

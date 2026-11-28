@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "engineering-judgement-coach",
-      "source": "./",
+      "source": "./plugins/engineering-judgement-coach",
       "description": "Mentor, challenge and verify AI-assisted work so engineers stay sharp."
     }
   ]

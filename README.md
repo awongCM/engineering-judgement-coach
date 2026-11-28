@@ -117,10 +117,12 @@ Details: [`adapters/cursor/README.md`](adapters/cursor/README.md).
 
 ## Claude Code and Codex
 
-Claude Code is packaged as a plugin (`.claude-plugin/plugin.json`) with a
-self-hosted marketplace catalog (`.claude-plugin/marketplace.json`). Test with
-`claude --plugin-dir .`, or install from the GitHub marketplace once pushed.
-Anthropic directory submit is documented in the adapter.
+Claude Code is packaged under `plugins/engineering-judgement-coach/` (regular
+files, no symlinks) with a repo marketplace catalog in
+`.claude-plugin/marketplace.json`. Sync with `./scripts/sync-claude-plugin.sh`,
+then test with `claude --plugin-dir ./plugins/engineering-judgement-coach`.
+For Anthropic’s directory, set **Plugin path** to
+`plugins/engineering-judgement-coach` — see the Claude adapter.
 
 - [`adapters/claude-code/README.md`](adapters/claude-code/README.md)
 - [`adapters/codex/README.md`](adapters/codex/README.md)

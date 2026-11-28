@@ -9,36 +9,30 @@ engineering-judgement-coach/
 ├── .cursor-plugin/
 │   └── plugin.json          # Cursor Plugin marketplace manifest
 ├── .claude-plugin/
-│   ├── plugin.json          # Claude Code plugin manifest
-│   └── marketplace.json     # Self-hosted Claude marketplace catalog
+│   └── marketplace.json     # Claude marketplace catalog → plugins/…
+├── plugins/
+│   └── engineering-judgement-coach/   # Claude directory plugin (no symlinks)
+│       ├── .claude-plugin/plugin.json
+│       ├── README.md
+│       ├── LICENSE
+│       └── skills/engineering-judgement-coach/   # synced copy of canonical skill
 ├── assets/
-│   └── logo.svg             # Marketplace logotype (1:1 plate)
+│   └── logo.svg             # Cursor Marketplace logotype (1:1 plate)
 ├── skills/
-│   └── engineering-judgement-coach/   # symlink → ../.agents/skills/engineering-judgement-coach
+│   └── engineering-judgement-coach/   # symlink → ../.agents/skills/… (Cursor)
 ├── .agents/
 │   └── skills/
-│       └── engineering-judgement-coach/
+│       └── engineering-judgement-coach/   # canonical skill body
 │           ├── SKILL.md
 │           ├── references/
-│           │   ├── mentoring-principles.md
-│           │   ├── engineering-judgement.md
-│           │   ├── code-governance.md
-│           │   ├── learning-framework.md
-│           │   └── agentic-engineering.md
 │           ├── personas/
-│           │   ├── java.md
-│           │   └── python.md
 │           └── workflows/
-│               ├── planning.md
-│               ├── implementation.md
-│               ├── code-review.md
-│               ├── debugging.md
-│               ├── architecture.md
-│               └── reflection.md
 ├── adapters/
 │   ├── cursor/README.md
 │   ├── claude-code/README.md
 │   └── codex/README.md
+├── scripts/
+│   └── sync-claude-plugin.sh
 ├── evaluations/
 │   ├── mentoring/scenarios.md
 │   ├── reasoning/scenarios.md
@@ -49,7 +43,9 @@ engineering-judgement-coach/
         └── plans/
 ```
 
-Canonical skill content lives only under `.agents/skills/`. The `skills/`
-symlink exists for Cursor and Claude Code plugin discovery and packaging.
+Canonical skill content lives under `.agents/skills/`. Cursor packaging uses the
+`skills/` symlink. Claude directory packaging uses a synced regular-file copy
+under `plugins/engineering-judgement-coach/` (required: no symlinks; submit that
+folder path only).
 
 No application runtime scaffold in this PoC.
