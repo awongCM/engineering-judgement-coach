@@ -40,7 +40,7 @@
 - [x] Create `.cursor-plugin/plugin.json` with name, description, version `0.1.0`, author, homepage, repository, license `MIT`, keywords, and `"skills": "./skills"`.
 - [x] `mkdir -p skills && ln -sfn ../.agents/skills/engineering-judgement-coach skills/engineering-judgement-coach`
 - [x] Verify symlink resolves to `SKILL.md` with `name: engineering-judgement-coach`.
-- [ ] Commit: `feat: add Cursor Plugin packaging for Marketplace`
+- [x] Commit: `feat: add Cursor Plugin packaging for Marketplace`
 
 ### Task 2: Docs for test and submit
 
@@ -53,7 +53,7 @@
 - [x] Document project-skill vs plugin install, `~/.cursor/plugins/local` test, and submit URL.
 - [x] Update tree diagrams for `.cursor-plugin/` and `skills/` symlink.
 - [x] Add short Marketplace note to README Cursor section.
-- [ ] Commit: `docs: document Cursor Marketplace plugin test and submit`
+- [x] Commit: `docs: document Cursor Marketplace plugin test and submit`
 
 ### Task 3: Local verification notes
 
