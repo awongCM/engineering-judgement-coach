@@ -159,9 +159,16 @@ Success is measured by improved engineering capability, not simply the number of
 
 The long-term direction remains skill-first: improve the engineer's capability inside existing coding-agent workflows rather than introducing another application they must use.
 
+## License
+
+This project is licensed under the [MIT License](LICENSE).
+
 ## Contributing
 
-See [`AGENTS.md`](AGENTS.md) for repository contributor instructions.
+Community contributions are welcome. See [`CONTRIBUTING.md`](CONTRIBUTING.md)
+for how to propose changes, what to avoid, and how to verify behaviour locally.
+
+Repository working rules for humans and coding agents: [`AGENTS.md`](AGENTS.md).
 
 Engineering Twin behaviour and knowledge live in:
 

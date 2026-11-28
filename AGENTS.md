@@ -1,5 +1,8 @@
 # AGENTS.md — Contributor instructions
 
+Human-oriented contribution guide: [`CONTRIBUTING.md`](CONTRIBUTING.md).
+License: [`LICENSE`](LICENSE) (MIT).
+
 Canonical product behaviour for the Engineering Twin lives in:
 
 `.agents/skills/engineering-twin/SKILL.md`
