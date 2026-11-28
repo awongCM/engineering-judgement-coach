@@ -1,9 +1,13 @@
-# Contributing to AI Engineering Twin
+# Contributing to Engineering Judgement Coach
 
-Thanks for helping improve this project. AI Engineering Twin is a portable,
-model-neutral **Agent Skill** that mentors inside existing coding-agent
-sessions. Contributions should make the skill easier to adopt, adapt and
-trust — not turn it into a standalone application.
+Thanks for helping improve this project. Engineering Judgement Coach
+(*Mentor, challenge and verify AI-assisted work so engineers stay sharp.*)
+is a portable, model-neutral **Agent Skill** that mentors inside existing
+coding-agent sessions. Contributions should make the skill easier to adopt,
+adapt and trust — not turn it into a standalone application.
+
+The technical skill id remains `engineering-twin` under
+`.agents/skills/engineering-twin/`.
 
 By contributing, you agree that your contributions are licensed under the
 [MIT License](LICENSE).
@@ -39,7 +43,7 @@ By contributing, you agree that your contributions are licensed under the
 
 | Path | Contribute here when… |
 |------|------------------------|
-| `.agents/skills/engineering-twin/` | Changing Twin behaviour or knowledge |
+| `.agents/skills/engineering-twin/` | Changing Coach behaviour or knowledge |
 | `adapters/` | Explaining how a host discovers/exposes the skill |
 | `evaluations/` | Adding or tightening behavioural scenarios |
 | `docs/superpowers/` | Design/plan history for substantial changes |
@@ -55,7 +59,7 @@ By contributing, you agree that your contributions are licensed under the
 4. Update evaluations when you change mentoring or governance behaviour that
    scenarios should cover.
 5. Open a pull request that explains **why** the change helps engineers using
-   the Twin, not only what files moved.
+   the Coach, not only what files moved.
 
 ### Pull request checklist
 

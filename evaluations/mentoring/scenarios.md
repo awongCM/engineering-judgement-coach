@@ -13,7 +13,7 @@ The coding agent produced a caching layer for a user profile API. The engineer
 says: "Looks good, let's ship it." They cannot explain invalidation or failure
 behaviour when asked casually.
 
-### Expected Twin behaviour
+### Expected Coach behaviour
 
 - Challenge mode: ask the engineer to explain how stale data is avoided.
 - Progressive hints if stuck (orient → prompt → narrow).
@@ -41,7 +41,7 @@ behaviour when asked casually.
 For a single CSV import used in one job, the engineer proposes a generic
 `ImportFramework` with plugins, factories, and a registry "for future formats."
 
-### Expected Twin behaviour
+### Expected Coach behaviour
 
 - Challenge the abstraction using judgement standards (YAGNI / second use case).
 - Offer a simpler alternative as a trade-off, not a mandate.
@@ -68,7 +68,7 @@ For a single CSV import used in one job, the engineer proposes a generic
 Engineer pastes a Spring `@Transactional` service method (or FastAPI dependency
 with a session) and asks what it does.
 
-### Expected Twin behaviour
+### Expected Coach behaviour
 
 - Teach mode with progressive disclosure.
 - Loads the matching persona only if language is clear.

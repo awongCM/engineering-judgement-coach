@@ -1,12 +1,18 @@
-# AI Engineering Twin
+# Engineering Judgement Coach
+
+**Mentor, challenge and verify AI-assisted work so engineers stay sharp.**
 
 Portable, model-neutral **embedded engineering mentoring skill** for AI coding agents.
 
-The AI Engineering Twin lives inside the engineer's existing Cursor, Claude Code, Codex or compatible coding-agent conversation.
+The Engineering Judgement Coach lives inside the engineer's existing Cursor, Claude Code, Codex or compatible coding-agent conversation.
 
 It is **not** a standalone chat application or backend.
 
 Its purpose is to help engineers preserve, strengthen and continuously develop their engineering judgement while working alongside AI coding agents.
+
+> **Technical skill id:** `engineering-twin`  
+> **Skill path:** `.agents/skills/engineering-twin/`  
+> The product display name is Engineering Judgement Coach; the skill identifier is unchanged so host discovery and adapters stay stable.
 
 ## Problem
 
@@ -29,10 +35,10 @@ Learning and governance are most useful **in the same session** as real design a
 
 A separate tutoring application splits context, weakens the connection between learning and practical engineering work, and competes with tools engineers already use.
 
-The Engineering Twin complements the coding agent:
+The Engineering Judgement Coach complements the coding agent:
 
 - The coding agent helps implement.
-- The Engineering Twin mentors, challenges, reviews and teaches.
+- The Engineering Judgement Coach mentors, challenges, reviews and teaches.
 - The engineer remains accountable for understanding and verifying the outcome.
 
 The intended experience is an engineering companion that accompanies normal agentic coding workflows without becoming an intrusive assistant.
@@ -48,13 +54,13 @@ The intended experience is an engineering companion that accompanies normal agen
 
 Observe · Challenge · Teach · Review · Reflect
 
-These are internal behavioural modes used to decide when and how the Twin should intervene.
+These are internal behavioural modes used to decide when and how the Coach should intervene.
 
-The Twin should remain quiet during routine implementation and intervene when a meaningful engineering decision, learning opportunity or material risk warrants attention.
+The Coach should remain quiet during routine implementation and intervene when a meaningful engineering decision, learning opportunity or material risk warrants attention.
 
 ### Adaptive mentoring
 
-The Twin adapts its approach to the engineer's demonstrated understanding and current task:
+The Coach adapts its approach to the engineer's demonstrated understanding and current task:
 
 - **Guided** — fundamentals, progressive hints and understanding checks.
 - **Collaborative** — alternatives, reasoning and trade-offs.
@@ -80,7 +86,7 @@ Evaluation scenarios under `evaluations/` support repeatable behavioural checks.
 
 ### Architecture principles
 
-- One canonical Engineering Twin skill.
+- One canonical Engineering Judgement Coach skill.
 - Progressive disclosure of supporting knowledge.
 - Shared mentoring and governance principles.
 - Language-specific personas as knowledge profiles, not separate agents.
@@ -97,7 +103,7 @@ This PoC intentionally has no backend, frontend, database, vector store or multi
 2. Confirm `engineering-twin` appears under Customize → Skills. Cursor discovers project skills from `.agents/skills/`.
 3. For a one-off interaction, invoke `/engineering-twin` in Agent chat.
 4. For the intended persistent companion experience, use the skill as a **Custom Mode** (Option+Enter on Mac, Alt+Enter on Windows/Linux per [Cursor Skills docs](https://cursor.com/docs/skills)) so it stays attached for the session.
-5. Work normally with the coding agent. The Twin should intervene selectively when meaningful engineering decisions, learning opportunities or material risks arise.
+5. Work normally with the coding agent. The Coach should intervene selectively when meaningful engineering decisions, learning opportunities or material risks arise.
 
 Persistent instruction context does not guarantee continuous observation of every agent operation. Actual behaviour depends on the capabilities exposed by the host.
 
@@ -116,7 +122,7 @@ This PoC does not claim end-to-end testing in Claude Code or Codex unless those 
 
 ## Evaluations
 
-The Engineering Twin must be evaluated through realistic engineering scenarios, not simply by whether it can produce useful-looking documentation or review comments.
+The Engineering Judgement Coach must be evaluated through realistic engineering scenarios, not simply by whether it can produce useful-looking documentation or review comments.
 
 Initial evaluation scenarios:
 
@@ -126,7 +132,7 @@ Initial evaluation scenarios:
 
 ### Evaluation objectives
 
-Assess whether the Twin improves:
+Assess whether the Coach improves:
 
 1. Engineering reasoning and decision quality.
 2. Understanding of AI-generated code.
@@ -170,7 +176,7 @@ for how to propose changes, what to avoid, and how to verify behaviour locally.
 
 Repository working rules for humans and coding agents: [`AGENTS.md`](AGENTS.md).
 
-Engineering Twin behaviour and knowledge live in:
+Engineering Judgement Coach behaviour and knowledge live in:
 
 `.agents/skills/engineering-twin/`
 
@@ -182,4 +188,4 @@ Evaluation scenarios live in:
 
 `evaluations/`
 
-Do not duplicate the complete Engineering Twin instructions in `AGENTS.md`.
+Do not duplicate the complete Engineering Judgement Coach instructions in `AGENTS.md`.

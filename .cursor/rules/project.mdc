@@ -1,11 +1,11 @@
 ---
-description: AI Engineering Twin project-wide rules
+description: Engineering Judgement Coach project-wide rules
 alwaysApply: true
 ---
 
 Follow the contributor instructions in /AGENTS.md.
 
-This repository is an embedded skill-first Engineering Twin.
+This repository is an embedded skill-first Engineering Judgement Coach.
 Canonical behaviour lives in `.agents/skills/engineering-twin/SKILL.md`.
 
 Maintain model neutrality and human engineering agency.

@@ -2,7 +2,7 @@
 
 Read and follow `AGENTS.md` for repository contribution rules.
 
-Twin runtime behaviour is defined only in:
+Coach runtime behaviour is defined only in:
 
 `.agents/skills/engineering-twin/SKILL.md`
 

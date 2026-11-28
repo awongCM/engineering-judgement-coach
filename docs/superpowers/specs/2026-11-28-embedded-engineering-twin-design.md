@@ -1,4 +1,4 @@
-# Embedded Engineering Twin — Design Spec
+# Embedded Engineering Judgement Coach — Design Spec
 
 - **Status:** Implemented as PoC on `feature/embedded-engineering-twin`
 - **Supersedes:** FastAPI Milestone 1 application foundation direction for this product slice

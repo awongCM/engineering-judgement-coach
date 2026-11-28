@@ -1,7 +1,7 @@
 # Milestone 1 — Foundation Implementation Plan
 
 > **SUPERSEDED (2026-11-28):** Do not execute this plan. The active product slice is
-> the embedded Engineering Twin skill
+> the embedded Engineering Judgement Coach skill
 > (`.agents/skills/engineering-twin/`). See
 > `docs/superpowers/specs/2026-11-28-embedded-engineering-twin-design.md`.
 
@@ -72,7 +72,7 @@
 [project]
 name = "ai-engineering-twin"
 version = "0.1.0"
-description = "AI Engineering Twin: model-neutral engineering learning and mentoring PoC"
+description = "Engineering Judgement Coach: model-neutral engineering learning and mentoring PoC"
 requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.115",
@@ -159,7 +159,7 @@ Expected: FAIL — `ModuleNotFoundError: No module named 'backend'`
 `backend/__init__.py`:
 
 ```python
-"""AI Engineering Twin backend package."""
+"""Engineering Judgement Coach backend package."""
 
 __version__ = "0.1.0"
 ```
@@ -2465,7 +2465,7 @@ def create_app(settings: Settings | None = None) -> FastAPI:
         finally:
             engine.dispose()
 
-    app = FastAPI(title="AI Engineering Twin", version=__version__, lifespan=lifespan)
+    app = FastAPI(title="Engineering Judgement Coach", version=__version__, lifespan=lifespan)
     app.include_router(health.router)
     app.include_router(personas.router)
 
@@ -2529,7 +2529,7 @@ git commit -m "feat(api): add app factory, health endpoint and persona endpoints
 - [ ] **Step 1: Write `README.md`**
 
 ````markdown
-# AI Engineering Twin
+# Engineering Judgement Coach
 
 A model-neutral, AI-powered engineering learning and mentoring application. It helps engineers
 keep hands-on skills sharp, strengthen fundamentals, learn new runtimes, and critically evaluate
@@ -2663,7 +2663,7 @@ API keys or credentials. `.env` is git-ignored.
 
 ## Overview
 
-AI Engineering Twin is a modular monolith: one FastAPI application and one PostgreSQL database,
+Engineering Judgement Coach is a modular monolith: one FastAPI application and one PostgreSQL database,
 with responsibilities separated by Python package. Shared workflows receive the active
 programming persona as context; there is no per-language agent.
 

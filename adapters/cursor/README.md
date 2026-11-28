@@ -27,8 +27,8 @@ compatibility workaround (symlink the same directory if required).
 1. Open this repository (or the feature worktree) as the Cursor workspace.
 2. Confirm Customize → Skills lists **engineering-twin**.
 3. In Agent chat, type `/` and select `engineering-twin`, or ask the agent to
-   apply the Engineering Twin skill.
-4. For a whole-session Twin stance, use the skill as a **Custom Mode**
+   apply the Engineering Judgement Coach skill.
+4. For a whole-session Coach stance, use the skill as a **Custom Mode**
    (Option+Enter / Alt+Enter per Cursor docs) so it stays attached beyond one
    message.
 
@@ -38,14 +38,14 @@ compatibility workaround (symlink the same directory if required).
 |-----------|-----------|
 | Skill in `.agents/skills/` | Catalogued; agent may auto-invoke from description, or you invoke via `/` |
 | `disable-model-invocation: true` | Explicit `/` only (not set on this skill by default) |
-| Cursor Rules (`alwaysApply`) | Always in context — **not** used for Twin behaviour; Twin is a skill |
+| Cursor Rules (`alwaysApply`) | Always in context — **not** used for Coach behaviour; Coach is a skill |
 | Custom Mode backed by skill | Keeps skill active for the session |
 
 ## Limitations (do not invent capabilities)
 
 - Invoking via `/` attaches the skill to a message; persistent session behaviour
   depends on Custom Mode or continued explicit use — see Cursor docs.
-- The Twin cannot claim continuous monitoring of tool execution beyond what the
+- The Coach cannot claim continuous monitoring of tool execution beyond what the
   host session exposes.
 - Some Cursor versions historically had uneven `.agents/skills` slash-command
   behaviour; if `/engineering-twin` does not appear, update Cursor or symlink
