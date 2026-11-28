@@ -9,6 +9,7 @@
   "homepage": "https://github.com/awongCM/engineering-judgement-coach",
   "repository": "https://github.com/awongCM/engineering-judgement-coach",
   "license": "MIT",
+  "logo": "assets/logo.svg",
   "keywords": [
     "mentoring",
     "engineering-judgement",

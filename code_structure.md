@@ -8,6 +8,8 @@ engineering-judgement-coach/
 ├── code_structure.md
 ├── .cursor-plugin/
 │   └── plugin.json          # Cursor Plugin marketplace manifest
+├── assets/
+│   └── logo.svg             # Marketplace logotype (1:1 plate)
 ├── skills/
 │   └── engineering-judgement-coach/   # symlink → ../.agents/skills/engineering-judgement-coach
 ├── .agents/
