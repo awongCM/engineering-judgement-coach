@@ -1,6 +1,6 @@
 # Cursor Marketplace plugin packaging — Design Spec
 
-- **Status:** Approved approach A (awaiting implementation)
+- **Status:** Implemented (approach A)
 - **Date:** 2026-11-28
 - **Depends on:** Embedded skill-first architecture; skill id `engineering-judgement-coach`
 - **Canonical behaviour (unchanged):** `.agents/skills/engineering-judgement-coach/SKILL.md`

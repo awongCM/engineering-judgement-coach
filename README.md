@@ -100,8 +100,13 @@ This PoC intentionally has no backend, frontend, database, vector store or multi
 
 ## Use in Cursor (initial host)
 
-1. Open this repository as your Cursor workspace.
-2. Confirm `engineering-judgement-coach` appears under Customize → Skills. Cursor discovers project skills from `.agents/skills/`.
+This repository is packaged as a Cursor Plugin (`.cursor-plugin/plugin.json`) for
+[Marketplace](https://cursor.com/marketplace) distribution once listed. Until
+then (and as a fallback), open the repo as a workspace or test via
+`~/.cursor/plugins/local` — see [`adapters/cursor/README.md`](adapters/cursor/README.md).
+
+1. Open this repository as your Cursor workspace, **or** install the plugin from the Marketplace / local plugins folder.
+2. Confirm `engineering-judgement-coach` appears under Customize → Skills. Cursor discovers project skills from `.agents/skills/` and plugin skills from `./skills`.
 3. For a one-off interaction, invoke `/engineering-judgement-coach` in Agent chat.
 4. For the intended persistent companion experience, use the skill as a **Custom Mode** (Option+Enter on Mac, Alt+Enter on Windows/Linux per [Cursor Skills docs](https://cursor.com/docs/skills)) so it stays attached for the session.
 5. Work normally with the coding agent. The Coach should intervene selectively when meaningful engineering decisions, learning opportunities or material risks arise.

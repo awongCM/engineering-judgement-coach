@@ -6,6 +6,10 @@ engineering-judgement-coach/
 ├── AGENTS.md
 ├── CLAUDE.md
 ├── code_structure.md
+├── .cursor-plugin/
+│   └── plugin.json          # Cursor Plugin marketplace manifest
+├── skills/
+│   └── engineering-judgement-coach/   # symlink → ../.agents/skills/engineering-judgement-coach
 ├── .agents/
 │   └── skills/
 │       └── engineering-judgement-coach/
@@ -39,5 +43,8 @@ engineering-judgement-coach/
         ├── specs/
         └── plans/
 ```
+
+Canonical skill content lives only under `.agents/skills/`. The `skills/`
+symlink exists for Cursor Plugin discovery and Marketplace packaging.
 
 No application runtime scaffold in this PoC.
