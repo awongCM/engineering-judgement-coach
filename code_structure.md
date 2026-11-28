@@ -1,36 +1,43 @@
+# Repository structure
+
+```text
 ai-engineering-twin/
-├── AGENTS.md
 ├── README.md
+├── AGENTS.md
 ├── CLAUDE.md
-├── .env.example
-├── .gitignore
-├── docker-compose.yml
-├── pyproject.toml
-├── docs/
-│   ├── PRODUCT_VISION.md
-│   ├── ARCHITECTURE.md
-│   ├── LEARNING_PHILOSOPHY.md
-│   ├── PERSONA_ARCHITECTURE.md
-│   ├── ENGINEERING_PRINCIPLES.md
-│   └── ROADMAP.md
-├── backend/
-│   ├── api/
-│   ├── agents/
-│   ├── learning/
-│   ├── mentoring/
-│   ├── governance/
-│   ├── personas/
-│   ├── assessment/
-│   ├── providers/
-│   ├── models/
-│   └── persistence/
-├── frontend/
-├── personas/
-│   ├── java/
-│   └── python/
-├── curriculum/
-│   ├── shared/
-│   └── cross-runtime/
-├── exercises/
+├── code_structure.md
+├── .agents/
+│   └── skills/
+│       └── engineering-twin/
+│           ├── SKILL.md
+│           ├── references/
+│           │   ├── mentoring-principles.md
+│           │   ├── engineering-judgement.md
+│           │   ├── code-governance.md
+│           │   ├── learning-framework.md
+│           │   └── agentic-engineering.md
+│           ├── personas/
+│           │   ├── java.md
+│           │   └── python.md
+│           └── workflows/
+│               ├── planning.md
+│               ├── implementation.md
+│               ├── code-review.md
+│               ├── debugging.md
+│               ├── architecture.md
+│               └── reflection.md
+├── adapters/
+│   ├── cursor/README.md
+│   ├── claude-code/README.md
+│   └── codex/README.md
 ├── evaluations/
-└── tests/
+│   ├── mentoring/scenarios.md
+│   ├── reasoning/scenarios.md
+│   └── governance/scenarios.md
+└── docs/
+    └── superpowers/
+        ├── specs/
+        └── plans/
+```
+
+No application runtime scaffold in this PoC.

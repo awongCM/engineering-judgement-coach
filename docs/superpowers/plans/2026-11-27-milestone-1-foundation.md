@@ -1,6 +1,11 @@
 # Milestone 1 — Foundation Implementation Plan
 
-> **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
+> **SUPERSEDED (2026-11-28):** Do not execute this plan. The active product slice is
+> the embedded Engineering Twin skill
+> (`.agents/skills/engineering-twin/`). See
+> `docs/superpowers/specs/2026-11-28-embedded-engineering-twin-design.md`.
+
+> **For agentic workers (historical):** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommended) or superpowers:executing-plans to implement this plan task-by-task. Steps use checkbox (`- [ ]`) syntax for tracking.
 
 **Goal:** A runnable FastAPI modular-monolith foundation that loads, validates, registers and resolves the Java and Python programming personas, exposes `/health` and `/personas` endpoints, and defines a provider-neutral LLM interface with a deterministic fake.
 
@@ -67,7 +72,7 @@
 [project]
 name = "ai-engineering-twin"
 version = "0.1.0"
-description = "HHB AI Engineering Twin: model-neutral engineering learning and mentoring PoC"
+description = "AI Engineering Twin: model-neutral engineering learning and mentoring PoC"
 requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.115",
@@ -154,7 +159,7 @@ Expected: FAIL — `ModuleNotFoundError: No module named 'backend'`
 `backend/__init__.py`:
 
 ```python
-"""HHB AI Engineering Twin backend package."""
+"""AI Engineering Twin backend package."""
 
 __version__ = "0.1.0"
 ```
@@ -2524,7 +2529,7 @@ git commit -m "feat(api): add app factory, health endpoint and persona endpoints
 - [ ] **Step 1: Write `README.md`**
 
 ````markdown
-# HHB AI Engineering Twin
+# AI Engineering Twin
 
 A model-neutral, AI-powered engineering learning and mentoring application. It helps engineers
 keep hands-on skills sharp, strengthen fundamentals, learn new runtimes, and critically evaluate

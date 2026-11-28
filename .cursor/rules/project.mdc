@@ -3,10 +3,12 @@ description: AI Engineering Twin project-wide rules
 alwaysApply: true
 ---
 
-Follow the project instructions in /AGENTS.md.
+Follow the contributor instructions in /AGENTS.md.
 
-Maintain modular architecture, model neutrality,
-testability and human engineering agency.
+This repository is an embedded skill-first Engineering Twin.
+Canonical behaviour lives in `.agents/skills/engineering-twin/SKILL.md`.
 
-Do not introduce unnecessary abstractions,
-frameworks or autonomous agents.
+Maintain model neutrality and human engineering agency.
+Do not introduce a standalone application scaffold, unnecessary
+frameworks, or autonomous multi-agent systems without an
+explicit approved requirement.
