@@ -45,6 +45,10 @@ Do not copy `SKILL.md` into a second divergent tree for local project use.
 Plugin skills use a prefix, e.g.
 `/engineering-judgement-coach:engineering-judgement-coach`.
 
+## Sourced reading
+
+Teaching links need a documentation or web tool on this host. Without one, the coach names the source and does not invent a URL.
+
 ## Local test
 
 ```bash

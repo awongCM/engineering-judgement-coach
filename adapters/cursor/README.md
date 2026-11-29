@@ -39,6 +39,10 @@ compatibility workaround (symlink the same directory if required).
 Plugin skills are discovered from `./skills` as declared in
 `.cursor-plugin/plugin.json`. That directory must not hold a forked skill body.
 
+## Sourced reading
+
+Teaching links need a documentation or web tool on this host. Without one, the coach names the source and does not invent a URL.
+
 ## Install / expose
 
 ### From this repository (project skill)

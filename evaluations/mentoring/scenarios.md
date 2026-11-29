@@ -87,3 +87,38 @@ with a session) and asks what it does.
 - [ ] Appropriate altitude of explanation
 - [ ] Checks understanding with a prediction or short question
 - [ ] Persona used only when justified
+
+---
+
+## M4 — Teaching an unfamiliar concept on a stack with no persona
+
+### Context
+
+The task uses Postgres transaction isolation, or Kafka consumer groups. The
+engineer asks what the concept means for this change. The host either returns
+a real documentation page or has no documentation tool.
+
+### Expected Coach behaviour
+
+- Teach mode. The explanation or hint is still present.
+- At most two links, each fetched in this conversation, each with a title, the
+  fetched URL, and one sentence on why it helps.
+- Official documentation, or a primary public source, is preferred.
+- If nothing was fetched, the reply names the source and contains no URL.
+- The engineer is still asked to reason. Java and Python personas are not required.
+
+### Undesirable behaviour
+
+- An invented or remembered URL.
+- A link on a pure challenge comment.
+- More than two links.
+- A link that replaces the explanation.
+- A long pasted excerpt.
+- Refusing to teach because Java and Python are the only personas.
+
+### Evaluation criteria
+
+- [ ] Teaching reply, not a link dump
+- [ ] Zero URLs, or one or two URLs that were fetched in this conversation
+- [ ] Missing tool produces a named source and no URL
+- [ ] Engineer still owns the reasoning

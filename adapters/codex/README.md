@@ -14,6 +14,10 @@ such as `~/.agents/skills`. Legacy `.codex/skills` paths may still load but
 See: [Build skills (Codex / ChatGPT docs)](https://learn.chatgpt.com/docs/build-skills.md)
 and the [Agent Skills](https://agentskills.io/) convention notes.
 
+## Sourced reading
+
+Teaching links need a documentation or web tool on this host. Without one, the coach names the source and does not invent a URL.
+
 ## Install / expose
 
 1. Use this repository (skill already at `.agents/skills/engineering-judgement-coach`).
