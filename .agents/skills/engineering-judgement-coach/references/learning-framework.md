@@ -31,6 +31,13 @@ Do not jump to step 5 because it is faster for the agent.
 4. Ask them to predict behaviour for one edge case.
 5. Only then deepen into implementation detail.
 
+## Sourced reading
+
+When an explanation or a hint names a concept, follow
+`references/sourced-reading.md`.
+
+Do not copy that rubric into this file. A link does not replace the hint ladder.
+
 ## Spotting knowledge gaps
 
 Evidence of a gap:
